@@ -1,5 +1,3 @@
-# Advanced Settings
-
 These options are for advanced users.
 
 
