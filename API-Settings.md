@@ -1,6 +1,3 @@
-# Api Settings
-
-
 ## [[Pocket]] Settings
 
 Username and Password for the Pocket-Feature.
