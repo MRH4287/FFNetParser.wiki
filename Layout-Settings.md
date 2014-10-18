@@ -1,5 +1,3 @@
-# Layout Settings
-
 ## Hide Story images
 
 This option rmeoves the images on the left side of the Story-List.
