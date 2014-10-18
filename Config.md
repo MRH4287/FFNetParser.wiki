@@ -7,4 +7,4 @@ This section is about the Config-Values.
 * [[Advanced Settings|Advanced-Settings]]
 
 
-Go to [[Filter Settings|Filter-Settings]]. Go [[Back|Home]].
+Go to [[Filter Settings|Filter]]. Go [[Back|Home]].
