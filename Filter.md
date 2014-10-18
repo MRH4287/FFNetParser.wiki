@@ -1,18 +1,28 @@
-The Filters are the main feature of this Script. 
+The Filters are the main feature of this extension. 
 
-With those filters, you can change the look and feel of the elements in the Story-List in some major aspects.
-
+With those filters, you can change the look and feel of the **Story-List**, it basically helps you organize this page so you can easily find what you want.
+By **Story-List**, I mean the list of stories that it appears after you've selected the specific category you want to read. I will be also calling **Listed-Story** to each story that appears listed.
 
 ## What is a Filter?
 
-A Filter is an element, that tells the Script how to manipulate an element in the Story-List.
+As I was saying, a filter is a customizable element that allows you, for example: to manipulate how **Listed-Stories** are shown and organize the Story-List.
+Bellow there is a more complete list of what a filter can do.
 
+## How to create a new Filter?
+
+After installing the extension, you will see that three new options are now available at the top gray menu. These three new options would be **Reparse Stories**, **Menu** and **Filter Collection**
+
+To create a Filter go to **Menu** and then find the **Add Field** Button. Once you click on it the new Filter is created and you can customize it right there.
+
+## How does a Filter work?
+
+While creating a filter one of the setting that you have to fill is the one called **Keywords**. Why? Cause it's the base, the foundation of your filter. You give the Filter certain keywords to search and then customize what happens with the stories that match that keywords that you selected.
 
 ## What can a Filter do?
 
 A filter can do the following:
 
-* Hide a specific Story
+* Hide specific Stories: If you want to hide all the stories that contain certain key words you have to create a filter with those keywords and un check the option **Display Found entires**
 * Change the Background-Color
 * Change the Color of the Info-Text
 * Add an Image to the Element
