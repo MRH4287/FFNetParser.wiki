@@ -1,5 +1,3 @@
-# Story Settings
-
 ## Max Search Depth
 This Option is used for the "In Story Search". It defines, how many pages the Script should request from the Server.
 
