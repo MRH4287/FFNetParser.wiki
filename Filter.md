@@ -57,3 +57,11 @@ If you want to match the word "Highschool" too, you can do the following:
 
 If you don't understand what that means, you can search for RegExp Tutorials or use filters from other users.
 
+
+# Where do i get Filters?
+
+The easiest way to get Filter-Settings is here: http://filter.mrh-development.de/
+
+It's a page i created for the sharing of Filter.
+
+Feel free to add your own to the List!
