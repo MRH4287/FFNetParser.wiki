@@ -99,7 +99,7 @@ Like i said, you don't have to use it, but it is the better way of doing it.
 
 Let's say, you want to filter every appearance of the word shipping in combimation with another word.
 
-_Pissible Values: Thunder-Shipping, Cloudshipping, Sunshipping, etc._
+_Possible Values: Thunder-Shipping, Cloudshipping, Sunshipping, etc._
 
 
 For that, you'll need a little more Regular Expression. The completed Filter looks something like that:
