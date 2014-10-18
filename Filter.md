@@ -46,6 +46,7 @@ It is not needed to have those, but it's good to have.
 General a Filter looks this way:
 
 `([^a-z]|^)(Your Filter Settings)([^a-z]|$)`
+
 For example, you are looking for the word "School" then you have two options:
 
 Write the Filter this way: School 
@@ -55,5 +56,6 @@ This Filter will only match the Word "School" and displays the found match corre
 If you want to match the word "Highschool" too, you can do the following:
 
 `([^a-z]|^)((?:High)?school)([^a-z]|$)`
+
 If you don't understand what that means, you can search for RegExp Tutorials or use filters from other users.
 
