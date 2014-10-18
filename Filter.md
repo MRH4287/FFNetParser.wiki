@@ -1,5 +1,3 @@
-# Filter
-
 The Filters are the main feature of this Script. 
 
 With those filters, you can change the look and feel of the elements in the Story-List in some major aspects.
