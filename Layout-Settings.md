@@ -115,4 +115,4 @@ _Default Value: Off_
 ***
 
 
-Go [[Config|Back]]. Go to [[API-Settings|API Settings]].
+Go [[Config|Back]]. Go to [[API Settings|API-Settings]].
