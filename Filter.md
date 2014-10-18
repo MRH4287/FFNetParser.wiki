@@ -26,7 +26,7 @@ Because of that, every text can be matched within the Story Element.
 
 This includes:
 
-Description
+* Description
 * Title
 * Username
 * Information (like Characters, etc.)
