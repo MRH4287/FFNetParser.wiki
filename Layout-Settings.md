@@ -72,9 +72,9 @@ _Default Value: #DFDFDF_
 
 
 
-## Enable the [[Reading-Help|Reading Help]]
+## Enable the [[Reading Help|Reading-Help]]
 
-This Option enables the [[Reading-Help|Reading Help]].
+This Option enables the [[Reading Help|Reading-Help]].
 Please check the corresponsing page for more information.
 
 _Default Value: Off_
@@ -83,7 +83,7 @@ _Default Value: Off_
 
 ## Reading Help Background Color
 
-The background-color for the [[Reading-Help|Reading Help]].
+The background-color for the [[Reading Help|Reading-Help]].
 Please check the corresponding page for more Information.
 
 _Default Value: (None)_
@@ -93,7 +93,7 @@ _Default Value: (None)_
 
 ## Reading Help Text Color
 
-The Text-Color for the [[Reading-Help|Reading Help]].
+The Text-Color for the [[Reading Help|Reading-Help]].
 
 Please check the corresponding page for more Information.
 
@@ -115,4 +115,4 @@ _Default Value: Off_
 ***
 
 
-Go [[Config|Back]]. Go to [[API Settings|API-Settings]].
+Go [[Back|Config]]. Go to [[API Settings|API-Settings]].
