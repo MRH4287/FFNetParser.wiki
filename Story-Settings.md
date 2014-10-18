@@ -42,7 +42,9 @@ This option defines the numbers of Chapters/Pages the script is going to load dy
 
 If the number is too high, your Browser might start to get slow. Because the content of all previous pages is still loaded.
 
-
 _Default Value: 5_
+
+
+***
 
 Go [[Back|Home]]. Go to [[Layout Settings|Layout-Settings]].
