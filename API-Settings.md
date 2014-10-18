@@ -47,5 +47,7 @@ _Default Value: (Generated at first run)_
 
 
 
+***
+
 
 Go [[Back|Config]]. Go to [[Advanced Settings|Advanced-Settings]].
