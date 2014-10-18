@@ -60,7 +60,7 @@ If you don't understand what that means, you can search for RegExp Tutorials or 
 
 # HowTo create a basic Filter
 
-You can create a new Filter by pressing the Button `Add new Filter` at the bottom of the 
+You can create a new Filter by pressing the Button `Add new Filter` at the bottom of the Menu.
 
 When you click that, a new Box should appear. This is your Filter.
 But in its current state, it doesn't know what to do.
