@@ -1,5 +1,3 @@
-# Config Values
-
 This section is about the Config-Values.
 * [[Story Settings|Story-Settings]]
 * [[Layout Settings|Layout-Settings]]
