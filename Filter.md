@@ -58,6 +58,70 @@ If you want to match the word "Highschool" too, you can do the following:
 If you don't understand what that means, you can search for RegExp Tutorials or use filters from other users.
 
 
+# HowTo create a basic Filter
+
+You can create a new Filter by pressing the Button `Add new Filter` at the bottom of the 
+
+When you click that, a new Box should appear. This is your Filter.
+But in its current state, it doesn't know what to do.
+
+The first thing to do, is to give the filter a Name.
+
+The name is later used to identify a matching story, so give it a name you'll recognize.
+
+
+The next thing to do, is to tell the Filter when it should activate.
+To do so, you have to define one or more Keywords.
+
+Every Keyword is parsed as something calles RegularExpression.
+
+A RegularExpression (or short RegExp) is a way to define a specific combination of words.
+It can do a lot of stuff but can get complex real fast.
+
+**Example 1**
+
+If you want to create a new Filter for your favorite Shipping (Relationship between two or more characters), you can do this.
+
+Let's say the name of the Word you are searching for is `Thundershipping`.
+
+You now have two options.
+The easiest option is to simply insert the name `Thundershipping` in the Keywords list.
+
+This works, but there is a better way. If you use the following "magic Text":
+
+`([^a-z]|^)(Thundershipping)([^a-z]|$)`
+
+
+If you use this style of Filter, my system can mark the corresponding elements in your Story-List.
+Like i said, you don't have to use it, but it is the better way of doing it.
+
+**Example 2** 
+
+Let's say, you want to filter every appearance of the word shipping in combimation with another word.
+
+_Pissible Values: Thunder-Shipping, Cloudshipping, Sunshipping, etc._
+
+
+For that, you'll need a little more Regular Expression. The completed Filter looks something like that:
+
+`([^a-z]|^)([a-z]+-?shipping)([^a-z]|$)`
+
+
+_Explaination:_ 
+* The Block `[a-z]` defines the range of characters from A to Z
+* The `+` says: At least once.
+* The `-?` means: There can be a `-`, but there don't have to be one. 
+
+
+After you created the Keywords, you can specify the "Ignore when" Conditions.
+Those mean: Only trigger, if the Keywords match, but the Ignore Conditions **don't** match.
+
+_You don't have to specifiy the "magic Text" for those._
+
+
+Now you can modify the Filter for your needs.
+
+
 # Where do i get Filters?
 
 The easiest way to get Filter-Settings is here: http://filter.mrh-development.de/
