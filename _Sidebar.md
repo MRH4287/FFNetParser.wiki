@@ -1,5 +1,6 @@
 * [[Home]]
 * [[About]]
+* [[Features]]
 * [[Filter]]
 * [[Config]]
   * [[Story Settings|Story-Settings]]
