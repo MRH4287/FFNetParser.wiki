@@ -32,109 +32,17 @@ A filter can do the following:
 
 * Add a Tag to the Element: It lets you add an tag to all those stories that matched the filter keyword.
 
-//## How does it work?
+## Every configuration step explained
 
-This System uses Filter settings based on RegularExpression.
+* **Name**: Here is where you name your Filter, remember that is with this name that you are going to identifiy and distinguish this filter from others on the Story-List so what you want is a short name so It does not take much screen space but that it also reminds you of what that filter is for.
 
-Because of that, every text can be matched within the Story Element.
+* **Display found entries**: If it's enabled, it'll show all the stories found on the Story-List. However, if dissabled, it will completely hide those stories. So if you want to hide al the stories that contain a particular word you should create a filter with that keyword and leave this option unchecked.
 
-This includes:
+* **Keyword**: Here is where you enter the Keyword or Keywords, even phrases that you want to be searched. To separate the words or phrases that you want to be searched you just separate them with a comma. Normal spaces are used to separate the words in the phrase you want to be searched.
 
-* Description
-* Title
-* Username
-* Information (like Characters, etc.)
+* **Ignore when**: If the keyword that you want to be searched has other common uses followed by other words and that's not what you are looking for. You can add exeptions here. This way if a Keyword is found but it matches what you entered in this secction then it will be ignored.
 
-There is also an option to search within the story itself. You can define how many chapters the Script is going to parse.
-
-If the selected filter finds a match within the story itself, then the element is marked the same way.
-
-These Regular expressions are using three Groups.
-
-The first and last group is used for the marking the keywords in the description text of the main page.
-
-It is not needed to have those, but it's good to have.
-
-General a Filter looks this way:
-
-`([^a-z]|^)(Your Filter Settings)([^a-z]|$)`
-
-For example, you are looking for the word "School" then you have two options:
-
-Write the Filter this way: School 
-The problem with that is, that this filter will also match the Word "Highschool"
-Write the Filter this way: `([^a-z]|^)(School)([^a-z]|$) `
-This Filter will only match the Word "School" and displays the found match correctly
-If you want to match the word "Highschool" too, you can do the following:
-
-`([^a-z]|^)((?:High)?school)([^a-z]|$)`
-
-If you don't understand what that means, you can search for RegExp Tutorials or use filters from other users.
-
-
-# HowTo create a basic Filter
-
-You can create a new Filter by pressing the Button `Add new Filter` at the bottom of the Menu.
-
-When you click that, a new Box should appear. This is your Filter.
-But in its current state, it doesn't know what to do.
-
-The first thing to do, is to give the filter a Name.
-
-The name is later used to identify a matching story, so give it a name you'll recognize.
-
-
-The next thing to do, is to tell the Filter when it should activate.
-To do so, you have to define one or more Keywords.
-
-Every Keyword is parsed as something calles RegularExpression.
-
-A RegularExpression (or short RegExp) is a way to define a specific combination of words.
-It can do a lot of stuff but can get complex real fast.
-
-**Example 1**
-
-If you want to create a new Filter for your favorite Shipping (Relationship between two or more characters), you can do this.
-
-Let's say the name of the Word you are searching for is `Thundershipping`.
-
-You now have two options.
-The easiest option is to simply insert the name `Thundershipping` in the Keywords list.
-
-This works, but there is a better way. If you use the following "magic Text":
-
-`([^a-z]|^)(Thundershipping)([^a-z]|$)`
-
-
-If you use this style of Filter, my system can mark the corresponding elements in your Story-List.
-Like i said, you don't have to use it, but it is the better way of doing it.
-
-**Example 2** 
-
-Let's say, you want to filter every appearance of the word shipping in combimation with another word.
-
-_Possible Values: Thunder-Shipping, Cloudshipping, Sunshipping, etc._
-
-
-For that, you'll need a little more Regular Expression. The completed Filter looks something like that:
-
-`([^a-z]|^)([a-z]+-?shipping)([^a-z]|$)`
-
-
-_Explaination:_ 
-* The Block `[a-z]` defines the range of characters from A to Z
-* The `+` says: At least once.
-* The `-?` means: There can be a `-`, but there don't have to be one. 
-
-
-After you created the Keywords, you can specify the "Ignore when" Conditions.
-Those mean: Only trigger, if the Keywords match, but the Ignore Conditions **don't** match.
-
-_You don't have to specifiy the "magic Text" for those._
-
-
-Now you can modify the Filter for your needs.
-
+* **Color**:   
 
 # Where do i get Filters?
 
