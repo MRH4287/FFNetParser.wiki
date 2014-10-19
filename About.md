@@ -26,3 +26,4 @@ That was the main goal. At this time, the Script didn't have a Interface. Furthe
 I told a friend of mine about the Script i wrote and he wanted to have it too. Because of that, i had to modify the Script. One of those modifications was the implementation of an Interface.
 
 
+[Work in Progress]
