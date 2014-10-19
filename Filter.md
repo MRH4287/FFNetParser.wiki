@@ -10,25 +10,29 @@ Bellow there is a more complete list of what a filter can do.
 
 ## How to create a new Filter?
 
-After installing the extension, you will see that three new options are now available at the top gray menu. These three new options would be **Reparse Stories**, **Menu** and **Filter Collection**
+After installing the extension, you will see that three new options are now available at the top gray menu. These three new options would be **Rerun Filter**, **Menu** and **Filter Collection**
 
-To create a Filter go to **Menu** and then find the **Add Field** Button. Once you click on it the new Filter is created and you can customize it right there.
+To create a Filter go to **Menu** and then find the **Add new Filter** Button. Once you click on it the new Filter is created and you can customize it right there.
 
 ## How does a Filter work?
 
-While creating a filter one of the setting that you have to fill is the one called **Keywords**. Why? Cause it's the base, the foundation of your filter. You give the Filter certain keywords to search and then customize what happens with the stories that match that keywords that you selected.
+When creating a filter, one of the setting that you have to fill is **Keywords**. Why? Because it's the base, the foundation, of your filter. You give the Filter certain keywords to search and then customize what happens with the stories that match that keywords that you selected.
 
 ## What can a Filter do?
 
 A filter can do the following:
 
-* Hide specific Stories: If you want to hide all the stories that contain certain key words you have to create a filter with those keywords and un check the option **Display Found entires**
-* Change the Background-Color
-* Change the Color of the Info-Text
-* Add an Image to the Element
-* Add a Tag to the Element
+* Hide specific Stories: If you want to hide all the stories that contain certain key words you have to create a filter with those keywords and uncheck the option **Display Found entires**. That Way, all the stories that match those keywords will be hidden.
 
-## How does it work?
+* Change the Background-Color: This configuration option is very important. It colors the entire rescangle of the **Listed-Story** including the summary and all, thus helping you spot very quickly the stories that have matched your filter.
+
+* Change the Color of the Info-Text: This is setting is to change the color of the text that goes below the summary of the story in the **Story-List** section. It is useful when due to the Background color of the Filter you chose, this text becomes hard to read. This way you can make it more legible by changing its color.
+
+* Add an Image to the Element: It lets you add an image to all those stories that matched the filter keyword.
+
+* Add a Tag to the Element: It lets you add an tag to all those stories that matched the filter keyword.
+
+//## How does it work?
 
 This System uses Filter settings based on RegularExpression.
 
