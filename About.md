@@ -1,6 +1,6 @@
 ## About myself
 
-My name is Manuel Holzhauser. I have studied Computer Science in the University of Applied Sciences Augsburg.
+My name is Manuel Holzhauser. I studied Computer Science in the University of Applied Sciences Augsburg.
 
 I love writing programs and Web-Pages. My main languages are:
 * C#
