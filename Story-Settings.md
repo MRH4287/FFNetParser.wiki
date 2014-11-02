@@ -26,7 +26,7 @@ This option removes the restriction on selecting and copying the Text of the sto
 _Default Value: Off_
 
 
-## Enable [[EndlessMode]]
+## Enable [[EndlessMode|Endless Mode]]
 If this Option is enabled, a new page is loaded as soon as you reach the end of the page.
 
 This works in the Story-List and for the Story itself.
