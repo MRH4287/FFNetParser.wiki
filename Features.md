@@ -19,4 +19,4 @@
 * Display only mode (Select a filter, only matching stories will be displayed)
 * Auto Updater
 * Synchronization 
-* Messaging System / Feedback Button
+* [[Messaging System]] / Feedback Button
