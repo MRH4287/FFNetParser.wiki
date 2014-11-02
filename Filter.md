@@ -42,7 +42,37 @@ A filter can do the following:
 
 * **Ignore when**: If the keyword that you want to be searched has other common uses followed by other words and that's not what you are looking for. You can add exeptions here. This way if a Keyword is found but it matches what you entered in this secction then it will be ignored.
 
-* **Color**:   
+* **Priority**: This options allows you to set the priority of a certain Filter. Please check the Chapter [[Priorities]] for more information.
+
+* **Color**:  The color option allows you to change the Background color of the found element. To easily modify the color, you can click on the Input-Field.
+
+* **Mouse Over Color**: This option allows you to change the color of the element, after you put your Cursor on it.
+
+* **Info Text Color**: A common problem can be, that the Info-Text on the bottom of the element isn't readable anymore. This option allows you to change the color of that Text.
+
+* **Highlight Color**: *Not Implemented yet*
+
+* **Background Image**: If you want to add an Image to every found element, you can do that. This option adds an Background Image to every found entry. You have to insert a valid URL to your Image that can be accessed by your browser. This can either be a Web-URL or a local URL.
+If you want to know what the local URL of an Image is, Drag & Drop a image from your computer on the Browser. 
+(Example: `file:///E:/images/2.gif` )
+
+* **Search in Stories**: This option allows you to search within the Story. With this option enabled, my script is going to request a certain ammount of chapters of each story. If one or more Keywords are found, the story is matching the Filter.
+
+* **Mark Chapter**: This Options adds a Note on the Headline of the Story. This note contains the name of the Filter and the Chapter in which the Filter was triggered.
+(Example: `[Cool Stories-2]` - The Filter `Cool Stories` found a match in Chapter `2`)
+If you put your cursor over those elements, you will get the sentence which triggered this filter.
+
+* **List Story**: Every Filter with this option enabled creates a List on top of every page. This List contains the name of the Filter and every matched Story / Chapter.
+
+* **Keep Searching**: This Option only matters if the `Search in Stories` Option is activated. With this deactivated, the script will stop searching for new matches after one match was found. If this option is activated, the script will keep searching.
+
+* **Mention in Headline**: For every Filter with this option activated, there will be an entry in the Summary top of every page
+
+* **Info Image**: This option allows you to add a little icon to the Headline of a story. This field is simmilar to the `Background Image` field. It also needs a valid URL. You can use the icons on the button to set this image.
+But you can also use your own images!
+
+* **Note**: *Not Implemented yet*
+
 
 # Where do i get Filters?
 
