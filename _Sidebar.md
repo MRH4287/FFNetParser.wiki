@@ -6,6 +6,7 @@
   * [[Display Only Mode]]
   * [[Messaging System]]
   * [[Saved Story Reminder]]
+  * [[Endless Mode]]
 * [[Config]]
   * [[Story Settings|Story-Settings]]
   * [[Layout Settings|Layout-Settings]]
