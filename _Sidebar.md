@@ -3,6 +3,8 @@
 * [[Features]]
   * [[Filter]]
   * [[Highlighter]]
+  * [[Display Only Mode]]
+  * [[Priorities]]
 * [[Config]]
   * [[Story Settings|Story-Settings]]
   * [[Layout Settings|Layout-Settings]]
