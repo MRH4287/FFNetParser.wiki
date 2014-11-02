@@ -18,3 +18,4 @@
 * [[Priority System|Priorities]]
 * Synchronization 
 * [[Messaging System]] / Feedback Button
+* [[Saved Story Reminder]]
