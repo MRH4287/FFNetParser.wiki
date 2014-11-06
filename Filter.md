@@ -36,9 +36,10 @@ A filter can do the following:
 
 * **Name**: Here is where you name your Filter, remember that is with this name that you are going to identifiy and distinguish this filter from others on the Story-List so what you want is a short name so It does not take much screen space but that it also reminds you of what that filter is for.
 
-* **Display found entries**: If it's enabled, it'll show all the stories found on the Story-List. However, if dissabled, it will completely hide those stories. So if you want to hide al the stories that contain a particular word you should create a filter with that keyword and leave this option unchecked.
+* **Display found entries**: If it's enabled, it'll show all the stories found on the Story-List. However, if dissabled, it will completely hide those stories. So if you want to hide all the stories that contain a particular word you should create a filter with that keyword and leave this option unchecked.
 
 * **Keyword**: Here is where you enter the Keyword or Keywords, even phrases that you want to be searched. To separate the words or phrases that you want to be searched you just separate them with a comma. Normal spaces are used to separate the words in the phrase you want to be searched.
+*For advanced Users:* [[FilterRegExp]] 
 
 * **Ignore when**: If the keyword that you want to be searched has other common uses followed by other words and that's not what you are looking for. You can add exeptions here. This way if a Keyword is found but it matches what you entered in this secction then it will be ignored.
 
