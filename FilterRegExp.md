@@ -79,6 +79,7 @@ For that, you'll need a little more Regular Expression. The completed Filter loo
 * The `+` says: At least once.
 * The `-?` means: There can be a -, but there don't have to be one.
 
+*Note: I set the Option to Case-Insensitive. Otherwise `[a-z]` would match a-z and not A-Z*
 
 After you created the Keywords, you can specify the "Ignore when" Conditions. Those mean: Only trigger, if the Keywords match, but the Ignore Conditions don't match.
 
