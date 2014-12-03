@@ -50,6 +50,22 @@ Normaly, thsi script changes the color of every element in the Story-List. Every
 _Default Value: Off_
 
 
+## Disable the parsing of Stories
+
+This Option disables the parsing of Stories itself.
+If this Option is activated, only the Story-List is parsed by the Script.
+
+Highlighter still work on Stories.
+
+_Default Value: Off_
+
+# Disable the resorting of Elements after a Filter match
+
+This Option disables the automatic call of the sorting Function after a Filter matches a Story.
+This may be usefull on slow Machines, as it reduces the needed operations.
+
+_Default Value: Off_
+
 ## Use Chrome to Synchronize Data
 
 This Option allows you to Sync your Config between multiple Chrome-Instances.
