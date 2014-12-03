@@ -1,3 +1,8 @@
+## Sort Elements by
+This Option activates the [[Story Sorting]] Function. Please check the curresponding page for more information.
+
+_Default Value: default_
+
 ## Max Search Depth
 This Option is used for the "In Story Search". It defines, how many pages the Script should request from the Server.
 
