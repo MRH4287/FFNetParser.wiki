@@ -9,7 +9,7 @@
    * Mention in Headline (Add a notification to the headline, how many elements of one filter has been found) 
 * Search with filters within the story (You can define the max depth for search)
 * Add [[Highlighter]] Options for specific Stories
-* [Pocket](http://getpocket.com) Feature:
+* [[Pocket]] Feature:
   Save an entire story to your Pocket (formally Read It Later) Account
 * Color Picker for easy Color selection
 * Switch pages with the cursor Keys
