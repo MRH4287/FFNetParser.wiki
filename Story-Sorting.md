@@ -6,7 +6,7 @@ There are currently the following Sorting Options:
 * Default Sorting (No Change / Inverted)
  ```  
  This is the default option. If you activate this, no sorting is done.
-  (Inverted does exactly what you think it does :smile: )
+  (Inverted does exactly what you think it does :3)
  ```
 
 * Suggested (High Up / Low Up)
