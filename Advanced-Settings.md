@@ -27,7 +27,7 @@ _Default Value: Off_
 
 
 
-## Disable the Paragraph Menu**
+## Disable the Paragraph Menu
 
 Disables the [[Saved Story Reminder]] Option.
 
