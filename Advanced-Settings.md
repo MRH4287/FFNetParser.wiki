@@ -59,7 +59,7 @@ Highlighter still work on Stories.
 
 _Default Value: Off_
 
-# Disable the resorting of Elements after a Filter match
+## Disable the resorting of Elements after a Filter match
 
 This Option disables the automatic call of the sorting Function after a Filter matches a Story.
 This may be usefull on slow Machines, as it reduces the needed operations.
