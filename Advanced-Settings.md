@@ -1,5 +1,10 @@
 These options are for advanced users.
 
+## Language
+
+Changes the [[Language|Translations]] of the Script.
+
+_Default Value: English_
 
 ## Disable Highlighter
 
