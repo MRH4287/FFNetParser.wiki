@@ -6,6 +6,7 @@
   * [[Display Only Mode]]
   * [[Messaging System]]
   * [[Saved Story Reminder]]
+  * [[Story Sorting]]
   * [[Endless Mode]]
   * [[Reading Help]]
 * [[Config]]
@@ -16,3 +17,4 @@
 * Misc
   * [[Import-Export]]
   * [[Priorities]]
+  * [[Translations]]
