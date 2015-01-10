@@ -110,6 +110,19 @@ Example: Chapters: 3 - Reviews: 2 - Chapter/Review Ratio: 1/0.67
 _Default Value: Off_
 
 
+## Enable Read-Chapter-Info
+
+Enables the Function [[Read Chapter Info]].
+Please read the corresponding Page for more information.
+
+_Default Value: Off_
+
+## Read Chapter - Chapter Name Template
+
+Template used for Chapter Name modification for the [[Read Chapter Info]] Feature.
+
+_Default Value: `[R] {Name}`_
+
 
 ## Something else ...
 
