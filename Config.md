@@ -1,3 +1,6 @@
+**The structure of the Config Elements is going to change in a following Update.**
+
+
 This section is about the Config-Values.
 * [[Story Settings|Story-Settings]]
 * [[Layout Settings|Layout-Settings]]
