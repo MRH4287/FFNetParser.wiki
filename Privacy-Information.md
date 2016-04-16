@@ -13,6 +13,13 @@ Don't forget to add an E-Mail Address where i should send your Data.
 # What data is sent?
 
 This section describes the Data that is sent to my Server.
+Please note, that the section below only applies if you are visiting the following domains:
+```
+ "http://www.fanfiction.net/*",
+ "http://www.fictionpress.com/*",
+ "https://www.fanfiction.net/*",
+ "https://www.fictionpress.com/*"
+```
 
 ## Token
 
