@@ -20,7 +20,7 @@ You always want the newest Version before anyone else?
 
 You don't mind possible bugs?
 
-Then follow this Link: [[Automatic BuildSystem]]
+Then follow this Link: [[Automatic Build System]]
 
 # Support Me?
 
